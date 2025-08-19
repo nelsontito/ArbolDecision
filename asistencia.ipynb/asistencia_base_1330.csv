@@ -1,0 +1,81 @@
+ID,Nombre,Fecha,HoraLlegada,Estado
+E001,Alba Monje Oswaldo,2025-08-18,13:30,Presente
+E002,Arteaga Melendez Adriano,2025-08-18,13:39,Tarde
+E003,Beyuma Vaca Andrea Briyith,2025-08-18,13:45,Presente
+E004,Gonzales Rojas Guido Alejandro,2025-08-18,13:52,Tarde
+E005,Mamani Cocarico Jherson Jose,2025-08-18,13:30,Presente
+E006,Mosqueira Cayo Jack Heider,2025-08-18,13:42,Presente
+E007,Mendoza Chavez Jose Gabriel,2025-08-18,13:30,Presente
+E008,Ramírez Duran Ruben Caleb,2025-08-18,13:30,Presente
+E009,Rodríguez Oliver Fernando Jesus,2025-08-18,13:30,Presente
+E010,Rojas Habu Guery Fernando,2025-08-18,13:30,Presente
+E011,Saucedo Soto Luis Alberto,2025-08-18,13:39,Tarde
+E012,Sendoya Alvarez Rossana,2025-08-18,13:30,Presente
+E013,Tarqui Quispe Roberto Carlos,2025-08-18,13:42,Tarde
+E014,Tito Gironda Nelson Edwin,2025-08-18,13:30,Presente
+E015,Velarde Rodriguez Maithe,2025-08-18,13:30,Presente
+E016,Villarroel Cespedes Briana Yudith,2025-08-18,13:30,Presente
+E001,Alba Monje Oswaldo,2025-08-19,13:30,Presente
+E002,Arteaga Melendez Adriano,2025-08-19,13:30,Presente
+E003,Beyuma Vaca Andrea Briyith,2025-08-19,13:35,Presente
+E004,Gonzales Rojas Guido Alejandro,2025-08-19,13:30,Presente
+E005,Mamani Cocarico Jherson Jose,2025-08-19,13:36,Tarde
+E006,Mosqueira Cayo Jack Heider,2025-08-19,13:39,Presente
+E007,Mendoza Chavez Jose Gabriel,2025-08-19,13:30,Presente
+E008,Ramírez Duran Ruben Caleb,2025-08-19,13:30,Presente
+E009,Rodríguez Oliver Fernando Jesus,2025-08-19,13:38,Tarde
+E010,Rojas Habu Guery Fernando,2025-08-19,13:30,Presente
+E011,Saucedo Soto Luis Alberto,2025-08-19,13:35,Tarde
+E012,Sendoya Alvarez Rossana,2025-08-19,13:30,Presente
+E013,Tarqui Quispe Roberto Carlos,2025-08-19,13:41,Tarde
+E014,Tito Gironda Nelson Edwin,2025-08-19,13:30,Presente
+E015,Velarde Rodriguez Maithe,2025-08-19,,Falta
+E016,Villarroel Cespedes Briana Yudith,2025-08-19,13:30,Presente
+E001,Alba Monje Oswaldo,2025-08-20,13:30,Presente
+E002,Arteaga Melendez Adriano,2025-08-20,13:30,Presente
+E003,Beyuma Vaca Andrea Briyith,2025-08-20,13:26,Presente
+E004,Gonzales Rojas Guido Alejandro,2025-08-20,13:51,Tarde
+E005,Mamani Cocarico Jherson Jose,2025-08-20,13:30,Presente
+E006,Mosqueira Cayo Jack Heider,2025-08-20,13:26,Presente
+E007,Mendoza Chavez Jose Gabriel,2025-08-20,13:30,Presente
+E008,Ramírez Duran Ruben Caleb,2025-08-20,13:30,Presente
+E009,Rodríguez Oliver Fernando Jesus,2025-08-20,13:38,Tarde
+E010,Rojas Habu Guery Fernando,2025-08-20,13:30,Presente
+E011,Saucedo Soto Luis Alberto,2025-08-20,13:30,Presente
+E012,Sendoya Alvarez Rossana,2025-08-20,13:30,Presente
+E013,Tarqui Quispe Roberto Carlos,2025-08-20,13:49,Tarde
+E014,Tito Gironda Nelson Edwin,2025-08-20,13:30,Presente
+E015,Velarde Rodriguez Maithe,2025-08-20,,Falta
+E016,Villarroel Cespedes Briana Yudith,2025-08-20,13:30,Presente
+E001,Alba Monje Oswaldo,2025-08-21,13:30,Presente
+E002,Arteaga Melendez Adriano,2025-08-21,13:30,Presente
+E003,Beyuma Vaca Andrea Briyith,2025-08-21,13:35,Presente
+E004,Gonzales Rojas Guido Alejandro,2025-08-21,13:35,Tarde
+E005,Mamani Cocarico Jherson Jose,2025-08-21,13:30,Presente
+E006,Mosqueira Cayo Jack Heider,2025-08-21,13:33,Presente
+E007,Mendoza Chavez Jose Gabriel,2025-08-21,13:30,Presente
+E008,Ramírez Duran Ruben Caleb,2025-08-21,13:30,Presente
+E009,Rodríguez Oliver Fernando Jesus,2025-08-21,13:48,Tarde
+E010,Rojas Habu Guery Fernando,2025-08-21,13:30,Presente
+E011,Saucedo Soto Luis Alberto,2025-08-21,13:30,Presente
+E012,Sendoya Alvarez Rossana,2025-08-21,13:30,Presente
+E013,Tarqui Quispe Roberto Carlos,2025-08-21,13:36,Tarde
+E014,Tito Gironda Nelson Edwin,2025-08-21,13:37,Tarde
+E015,Velarde Rodriguez Maithe,2025-08-21,,Falta
+E016,Villarroel Cespedes Briana Yudith,2025-08-21,13:30,Presente
+E001,Alba Monje Oswaldo,2025-08-22,13:30,Presente
+E002,Arteaga Melendez Adriano,2025-08-22,13:30,Presente
+E003,Beyuma Vaca Andrea Briyith,2025-08-22,,Falta
+E004,Gonzales Rojas Guido Alejandro,2025-08-22,13:51,Tarde
+E005,Mamani Cocarico Jherson Jose,2025-08-22,13:30,Presente
+E006,Mosqueira Cayo Jack Heider,2025-08-22,,Falta
+E007,Mendoza Chavez Jose Gabriel,2025-08-22,13:30,Presente
+E008,Ramírez Duran Ruben Caleb,2025-08-22,13:30,Presente
+E009,Rodríguez Oliver Fernando Jesus,2025-08-22,13:49,Tarde
+E010,Rojas Habu Guery Fernando,2025-08-22,13:30,Presente
+E011,Saucedo Soto Luis Alberto,2025-08-22,13:30,Presente
+E012,Sendoya Alvarez Rossana,2025-08-22,13:30,Presente
+E013,Tarqui Quispe Roberto Carlos,2025-08-22,13:44,Tarde
+E014,Tito Gironda Nelson Edwin,2025-08-22,13:30,Presente
+E015,Velarde Rodriguez Maithe,2025-08-22,13:28,Presente
+E016,Villarroel Cespedes Briana Yudith,2025-08-22,13:30,Presente
